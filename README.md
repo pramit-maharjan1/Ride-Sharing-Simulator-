@@ -1,17 +1,60 @@
-# React + Vite
+Namlo Ride Simulator
+Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Namlo Ride Simulator is a web-based real-time ride-sharing simulation platform built using React, Firebase Realtime Database, React Router, and React Leaflet.
 
-Currently, two official plugins are available:
+The application simulates both Rider and Driver workflows inside a single frontend application without using a custom backend server.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
+Login screen with hardcoded credentials
+Rider interface
+Driver interface
+Role selection page
+Real-time ride synchronization using Firebase Realtime Database
+Interactive map using React Leaflet
+Ride status lifecycle management
+REQUESTING
+ACTIVE
+REJECTED
+COMPLETED
+Ride history persistence through MockAPI REST endpoints
+History page for viewing completed ride records
+Test Credentials
 
-## React Compiler
+Username:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+intern@namlotech.com
 
-## Expanding the ESLint configuration
+Password:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Ride-Sharing-Simulator-
+namlo2026
+
+Technologies Used
+React
+Vite
+Firebase Realtime Database
+React Router DOM
+React Leaflet
+Axios
+MockAPI
+Hybrid Architecture
+
+The application uses a hybrid data architecture:
+
+Real-Time Layer
+
+Firebase Realtime Database is used for:
+
+Ride requests
+Ride status updates
+Live synchronization between Rider and Driver interfaces
+Persistent Layer
+
+MockAPI REST endpoints are used for:
+
+Ride history storage
+Completed ride records
+Rejected ride records
+Historical ride retrieval
+
+This separation allows transient live data to remain in Firebase while permanent records are stored using standard HTTP requests.
